@@ -33,16 +33,15 @@ same ports on the computer running Herdr.
 From the checkout:
 
 ```sh
-./install.sh             # symlink into ~/.config/herdr-app/mods/ports + cmd-shift-f
-./install.sh --no-key    # ...without touching keys.json
-PORTS_KEY=cmd-ctrl-p ./install.sh
+./install.py             # symlink into ~/.config/herdr-app/mods/ports + cmd-shift-f
+./install.py --no-key    # ...without touching keys.json
+PORTS_KEY=cmd-ctrl-p ./install.py
 ```
 
-Alternatively clone the repo straight into `~/.config/herdr-app/mods/ports`
-(the folder name `ports` is the mod name the palette entry opens), then run
-`install.sh` from there. The installer symlinks this checkout into the mods
-folder, so Herdr hot-reloads edits and `git pull` updates the mod. The key is
-bound as `{"command":"mod.open","args":{"name":"ports"}}`.
+The installer symlinks this folder into `~/.config/herdr-app/mods/ports` (the
+folder name `ports` is the mod name the palette entry opens), so Herdr
+hot-reloads edits and `git pull` updates the mod. The key is bound as
+`{"command":"mod.open","args":{"name":"ports"}}`.
 
 The command palette has *Forward remote ports…* even without a key.
 
@@ -112,7 +111,7 @@ Port discovery sends one shell script to the remote machine through
 ```sh
 bun test                 # scan parsers, ssh arguments, labels
 herdr-app check .        # validates mod.json + main.js
-./install.sh             # re-apply symlink and key after edits
+./install.py             # re-apply symlink and key after edits
 ```
 
 `lib.js` is dependency-free so it stays testable under plain `bun test`;

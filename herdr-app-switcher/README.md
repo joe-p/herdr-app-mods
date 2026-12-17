@@ -13,13 +13,13 @@ on this machine or on any machine `hc` is connected to.
 ## Install
 
 ```sh
-./install.sh            # symlink into ~/.config/herdr-app/mods + bind cmd-shift-o
-./install.sh --no-key   # ...without touching your keymap
-REPO_SWITCHER_KEY=cmd-ctrl-r ./install.sh
+./install.py            # symlink into ~/.config/herdr-app/mods + bind cmd-shift-o
+./install.py --no-key   # ...without touching your keymap
+REPO_SWITCHER_KEY=cmd-ctrl-r ./install.py
 ```
 
 The mod also appears in the command palette as *Switch to repo…*, so a key
-binding is optional. Re-run `install.sh` after pulling changes (it is
+binding is optional. Re-run `install.py` after pulling changes (it is
 idempotent); while the app is running, edits reload on save.
 
 ## Configure
