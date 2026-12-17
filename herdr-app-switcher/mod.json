@@ -1,0 +1,21 @@
+{
+  "place": "none",
+  "title": "Repo Switcher",
+  "overlay": {
+    "kind": "popup",
+    "at": "top",
+    "offset": 40,
+    "width": 720,
+    "height": 0.75
+  },
+  "palette": [
+    {
+      "title": "Switch to repo\u2026",
+      "command": "mod.open",
+      "args": {
+        "name": "repo-switcher"
+      },
+      "words": "git repo repository space project open jump switch"
+    }
+  ]
+}

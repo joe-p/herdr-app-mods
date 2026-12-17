@@ -1,0 +1,19 @@
+{
+  "place": "none",
+  "title": "Port Forwarding",
+  "overlay": {
+    "kind": "popup",
+    "width": 640,
+    "height": 0.8
+  },
+  "palette": [
+    {
+      "title": "Forward remote ports\u2026",
+      "command": "mod.open",
+      "args": {
+        "name": "ports"
+      },
+      "words": "port ports forward tunnel ssh remote localhost bind listen"
+    }
+  ]
+}

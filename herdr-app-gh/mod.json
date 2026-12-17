@@ -1,0 +1,19 @@
+{
+  "place": "none",
+  "title": "Issues & PRs",
+  "overlay": {
+    "kind": "popup",
+    "width": 720,
+    "height": 0.75
+  },
+  "palette": [
+    {
+      "title": "GitHub issues & pull requests",
+      "command": "mod.open",
+      "args": {
+        "name": "gh-prs"
+      },
+      "words": "github gh issue issues pull request pr review branch checks"
+    }
+  ]
+}
